@@ -14,14 +14,14 @@ For example, a chapter on least squares could ask what makes one line fit a set 
 
 ## Reading experience
 
-Build the explanation around what readers can see and try. Wherever possible, pair the math with a visual so readers can see how changing a value affects both the picture and the equation. The [content style guide](CONTENT_STYLE_GUIDE.md) gives a worked example and flexible chapter conventions.
+Build the explanation around what readers can see and try. Wherever possible, pair the math with a visual so readers can see how changing a value affects both the picture and the equation. The [content style guide](docs/CONTENT_STYLE_GUIDE.md) gives a worked example and flexible chapter conventions.
 
 - Support long reading sessions with clear headings, in-page navigation, readable typography and responsive layouts.
 - Place diagrams, adjustable graphs, simulations or animations near the ideas they explain. Load heavier components as needed.
 - When programming helps, compare a from-scratch implementation with a library solution on the same input.
 - Include meaningful practice with worked solutions or explanatory feedback. A prediction or short exercise can work as well as a quiz.
 - Make important explanations available without operating a widget. Support keyboard navigation, reduced motion and text alternatives.
-- Connect claims to numbered citations and finish each chapter with its own references. See the [editorial policy](EDITORIAL_POLICY.md).
+- Connect claims to numbered citations and finish each chapter with its own references. See the [editorial policy](docs/EDITORIAL_POLICY.md).
 
 The planned reading layout includes a floating table of contents, reading progress, a shared glossary and interactive previews for terms and citations. Possible later features include dark mode, bookmarks saved on the device, concept maps, full-screen experiments and a way to report errors through GitHub Issues.
 
@@ -45,12 +45,44 @@ Start with Git, Node.js LTS and npm. Pin the Node version and commit the lockfil
 ## Adding a chapter
 
 1. Choose a concept, a reader question and what the reader should be able to do afterward.
-2. Research the topic and record evidence using the [editorial policy](EDITORIAL_POLICY.md).
+2. Research the topic and record evidence using the [editorial policy](docs/EDITORIAL_POLICY.md).
 3. Draft a standalone explanation. Add examples, visuals and practice suited to the topic.
 4. Check the prose, examples, interactions, answers and references. Record what was verified and what remains open.
 5. Preview on desktop and mobile, then publish when the chapter passes review.
 
-A possible layout once the site exists is `src/content/chapters/<slug>.mdx` for writing, `src/components/` for reusable interactions, `src/lib/` for calculation logic, `research/references.bib` for shared citations and `research/fact-checks/<slug>.md` for review notes. These paths are proposals. [AGENTS.md](AGENTS.md) guides AI-assisted work.
+Work on one chapter or feature at a time, each in its own pull request. [CONTRIBUTING.md](CONTRIBUTING.md) walks through the routine. [AGENTS.md](AGENTS.md) guides AI-assisted work.
+
+## Repository layout
+
+These exist now:
+
+```text
+README.md            project direction
+AGENTS.md            rules for AI helpers
+CONTRIBUTING.md      how a change gets from idea to main
+docs/
+  CONTENT_STYLE_GUIDE.md   how chapters teach
+  EDITORIAL_POLICY.md      how facts and sources get checked
+  decisions/               what was decided and why
+  templates/               starting files for chapters and review records
+```
+
+These are planned and get added when something needs them:
+
+```text
+research/
+  references.bib           shared bibliography
+  fact-checks/<slug>.md    review record for each chapter
+src/
+  content/chapters/<slug>/
+    index.mdx              the writing
+    visuals/               visuals only this chapter uses
+  components/              visuals and interface parts shared by chapters
+  lib/                     calculations, kept separate so they can be tested
+tests/
+```
+
+A `<slug>` is the short name in a chapter's address, such as `least-squares`. A visual starts in its chapter's folder and moves to `src/components/` when a second chapter needs it.
 
 ## Planned publishing workflow
 
