@@ -1,6 +1,8 @@
 # Working on this textbook
 
-Read [README.md](README.md) for the project direction. Before writing, reviewing or changing educational material, read the [content style guide](CONTENT_STYLE_GUIDE.md) and [editorial policy](EDITORIAL_POLICY.md).
+Read [README.md](README.md) for the project direction. Before writing, reviewing or changing educational material, read the [content style guide](docs/CONTENT_STYLE_GUIDE.md) and [editorial policy](docs/EDITORIAL_POLICY.md).
+
+Follow [CONTRIBUTING.md](CONTRIBUTING.md) for branches and pull requests. Read the [decision records](docs/decisions/) before changing the workflow or layout, and add one when a choice would be hard to reverse or puzzling later.
 
 ## Keep the scope local
 
