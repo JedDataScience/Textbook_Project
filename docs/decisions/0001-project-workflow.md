@@ -1,7 +1,7 @@
 # 1. Use a light pull request workflow
 
 - **Date:** 2026-12-27
-- **Status:** Accepted
+- **Status:** Partly replaced by [decision 2](0002-relaxed-solo-workflow.md), which limits pull requests to new chapters. The folder layout and order of work still apply.
 
 ## Why this came up
 

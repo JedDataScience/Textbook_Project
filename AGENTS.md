@@ -2,7 +2,7 @@
 
 Read [README.md](README.md) for the project direction. Before writing, reviewing or changing educational material, read the [content style guide](docs/CONTENT_STYLE_GUIDE.md) and [editorial policy](docs/EDITORIAL_POLICY.md).
 
-Follow [CONTRIBUTING.md](CONTRIBUTING.md) for branches and pull requests. Read the [decision records](docs/decisions/) before changing the workflow or layout, and add one when a choice would be hard to reverse or puzzling later.
+Follow [CONTRIBUTING.md](CONTRIBUTING.md) for branches and commits. Only new chapters need a pull request. Other changes can go straight to `main` once the author approves them, so show the author what changed before pushing. Read the [decision records](docs/decisions/) before changing the workflow or layout, and add one when a choice would be hard to reverse or puzzling later.
 
 ## Keep the scope local
 

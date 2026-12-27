@@ -50,7 +50,7 @@ Start with Git, Node.js LTS and npm. Pin the Node version and commit the lockfil
 4. Check the prose, examples, interactions, answers and references. Record what was verified and what remains open.
 5. Preview on desktop and mobile, then publish when the chapter passes review.
 
-Work on one chapter or feature at a time, each in its own pull request. [CONTRIBUTING.md](CONTRIBUTING.md) walks through the routine. [AGENTS.md](AGENTS.md) guides AI-assisted work.
+Each new chapter joins the textbook through one pull request. Other changes can go straight to `main`. [CONTRIBUTING.md](CONTRIBUTING.md) walks through the routine. [AGENTS.md](AGENTS.md) guides AI-assisted work.
 
 ## Repository layout
 
@@ -86,7 +86,7 @@ A `<slug>` is the short name in a chapter's address, such as `least-squares`. A 
 
 ## Planned publishing workflow
 
-- Preview locally with `npm run dev` once the site is configured. Validate pull requests and pushes to the default branch without changing the public site.
+- Preview locally with `npm run dev` once the site is configured. Check every push and every chapter pull request without changing the public site.
 - Run the build, citation checks, calculation tests and browser tests in GitHub Actions. Keep drafts out of public output and search indexes.
 - Publish by pushing a release tag such as `v0.1.0` on a reviewed commit. Configure the Pages environment to allow release tags. Have Actions validate the tag and commit, repeat checks, build the tagged revision and deploy the static output to GitHub Pages.
 - Use patch releases for corrections, minor releases for new chapters or exercises and major releases for substantial reorganizations. Record changes and corrections in GitHub Releases or a changelog.
