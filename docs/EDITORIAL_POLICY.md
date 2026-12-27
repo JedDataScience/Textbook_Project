@@ -25,7 +25,16 @@ End every chapter with a **References** section listing the works actually cited
 | Standard or documentation | Issuing body, title, identifier, version, section and stable link |
 | Dataset or web resource | Creator, title, release or update date, URL or DOI, access date for changing content and license |
 
-Use stable keys in the shared bibliography once available. Check that links resolve to the intended work and that every citation has a matching entry. Keep optional further reading distinct from evidence cited.
+### Citation keys
+
+A citation key is the short ID that points to one source in the shared bibliography. Build it from the first author's family name, the year and the first main word of the title, in lowercase with no spaces or accents. Skip small words such as "a", "the" and "on". For example, Francis Galton's 1886 paper "Regression Towards Mediocrity in Hereditary Stature" becomes `galton1886regression`.
+
+- For a source with no named author, use the publisher or organization's short name.
+- For a source with no date, write `nd` in place of the year.
+- If two sources would share a key, add `b` to the end of the second one, then `c`, and so on.
+- Once a chapter uses a key, keep it. Renaming it breaks the citation.
+
+Check that links resolve to the intended work and that every citation has a matching entry. Keep optional further reading distinct from evidence cited.
 
 ## Verify the teaching material
 
@@ -37,13 +46,26 @@ Use stable keys in the shared bibliography once available. Check that links reso
 
 ## Review and publication
 
-Keep a short review record per chapter, either alongside the draft or in a separate research note. Record the revision, actual review date, who or what performed each check, evidence locations, results and unresolved issues. A compact table is sufficient.
+Keep a short review record per chapter in `research/fact-checks/<slug>.md`, starting from the [review record template](templates/review-record.md). Record the revision, actual review date, who or what performed each check, evidence locations, results and unresolved issues. A compact table is sufficient.
 
 | Claim or item | Source and locator or independent check | Result and remaining work |
 | --- | --- | --- |
 | Example entry for a model | Compare with a hand-calculated case and a boundary case | Pending |
 
-Start as **Draft**. Use **Research in progress** while gathering evidence and **Requires updating** when a known issue warrants rechecking. Use **Author verified** only after the author has completed and recorded the checks. Reserve **Independently reviewed** and **Subject-matter expert reviewed** for documented reviews by people who meet those descriptions. Expert review is optional. Identify the scope of any partial review.
+### Chapter status
+
+Write the status at the top of the chapter file, as in `status: draft`. That line is the official status. Log each change in the review record.
+
+| Value | Meaning | Public site |
+| --- | --- | --- |
+| `draft` | Starting point for every chapter. | Hidden |
+| `research-in-progress` | Evidence is still being gathered. | Hidden |
+| `author-verified` | The author has completed and recorded the checks. | Can be published |
+| `independently-reviewed` | Someone other than the author completed a documented review. | Can be published |
+| `expert-reviewed` | A subject-matter expert completed a documented review. Optional. | Can be published |
+| `requires-updating` | A known issue warrants rechecking. | Flagged, or withdrawn if seriously misleading |
+
+Reserve the two reviewed values for people who meet those descriptions. Identify the scope of any partial review.
 
 Publish only after the author has verified the material, unresolved accuracy issues have been addressed and the chapter includes its references. AI assistance and automated tests can help find problems. Neither establishes that a source supports a claim or that a human reviewed it.
 

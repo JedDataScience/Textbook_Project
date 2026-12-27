@@ -2,7 +2,7 @@
 
 **Help readers see the idea as they learn the math.** When a relationship can be drawn, show it where the reader first needs it. Give the reader something specific to look for, then connect what they see to the words, symbols and calculations on the page.
 
-These are defaults for individual chapters. Adapt the depth, order, examples and media to the question at hand. A chapter can stand alone, span several subjects or have no section yet. There is no prescribed length, outline or number of visuals. The [editorial policy](EDITORIAL_POLICY.md) applies to every chapter.
+These are defaults for individual chapters. Adapt the depth, order, examples and media to the question at hand. A chapter can stand alone, span several subjects or have no section yet. There is no prescribed length, outline or number of visuals. The [chapter template](templates/chapter.mdx) is a starting point, and its sections are optional. The [editorial policy](EDITORIAL_POLICY.md) applies to every chapter.
 
 ## Start with a question readers can picture
 
